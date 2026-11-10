@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* 1. THE BASE COMPONENT: This targets BOTH boxes */
+.card {
+    background-color: #1B1B1B; /* CHANGE TO: Your Text/Background color */
+    color: #FFF;
+    border-width: 5px;
+    border-style: solid; 
+    padding: 40px;
+}
+
+/* 2. THE MODIFIERS: These give each box a unique border color */
+.box-a {
+    border-color: #2D6A4F; /* CHANGE TO: Your Primary color */
+    margin-bottom: 50px;
+}
+
+.box-b {
+    border-color: #E9C46A; /* CHANGE TO: Your Accent color */
+    border-radius: 30px;
+}
