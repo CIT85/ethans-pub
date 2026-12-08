@@ -1,0 +1,228 @@
+* { box-sizing: border-box; }
+
+img, figure {
+    max-inline-size: 100%;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #1b1b1b;
+    color: white;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #2d6a4f;
+    font-size: 2rem;
+    line-height: 1.1;
+
+    @media (min-width: 700px) {
+        font-size: 2.5rem;    /* desktop scale-up */
+    }
+}
+
+h2 {
+    font-size: 1.5rem;
+    line-height: 1.1;
+    @media (min-width: 700px) {
+        font-size: 2rem;      /* desktop scale-up */
+    }
+}
+
+nav {
+    text-align: center;
+    color: #e9c46a;
+}
+
+.site-footer {
+    background-color: #2d6a4f;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* SHARED STYLES: All boxes get these rules */
+.swatch {
+    height: 150px;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid gray; /* Default Border */
+    border-radius: 7px;
+    color: white; /* Default text color inside boxes */
+}
+
+/* UNIQUE STYLES: Update the HEX codes below */
+
+/* 1. Primary Color */
+.primary {
+    background-color: #2d6a4f; /* CHANGE THIS */
+}
+
+/* 2. Accent Color */
+.accent {
+    background-color: #e9c46a; /* CHANGE THIS */
+}
+
+/* 3. Text/Light Color */
+.text {
+    background-color: #1b1b1b; /* CHANGE THIS */
+    color: black; /* Dark text for light background */
+}
+
+/* Base link state — reserves padding and border space */
+a {
+    color: #B3679B;
+    padding: 4px 8px;
+    border: 2px solid transparent;
+    text-decoration: none;
+}
+
+/* Hover + focus share the same visible changes */
+a:hover,
+a:focus {
+    color: #E9C46A;
+    background-color: #1B1B1B;
+    border: 2px solid #E9C46A;
+}
+
+/* CTA button: same no-jump principle */
+.cta-button {
+    display: inline-block;
+    background-color: #B3679B;
+    color: #1B1B1B;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    background-color: #1B1B1B;
+    color: #B3679B;
+    border: 2px solid #B3679B;
+}
+
+/* Custom list markers (global) */
+li::marker {
+    content: "➔ ";
+    color: #E9C46A;
+}
+
+section {
+    margin-block: 20px;
+}
+
+.cta-box {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: #623CEA;
+    text-align: center;
+    border: 2px solid;
+    border-radius: 7px;
+}
+
+.cta-button:hover {
+    background-color: #1B1B1B;
+    color: #B3679B;
+}
+
+article {
+    background-color: #623CEA;
+    border: 2px solid;
+    padding: 2rem;
+}
+
+/* Final W3C Validation Check: Passed 11/16 */
+
+.hero-section {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("../images/prologue-and-the-promise.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    padding: 80px 20px;
+}
+
+/* DESCENDANT SELECTOR — Step 1 requirement */
+.hero-section h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    color: #f0f0f0;
+    text-align: center;
+    font-size: 1.125rem;
+}
+
+.cta-box {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: #623CEA;
+    background-image: url("../images/texture.jpg");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    text-align: center;
+    border: 2px solid;
+    border-radius: 7px;
+}
+
+/* DESCENDANT SELECTOR — Step 2 requirement */
+.cta-box h2 {
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.cta-box p {
+    color: #f0f0f0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.wrapper {
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+nav.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-block: 1rem;
+
+    @media (max-width: 600px) {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.feature-grid {
+    display: grid;
+    gap: 2rem;
+
+    @media (min-width: 700px) {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
